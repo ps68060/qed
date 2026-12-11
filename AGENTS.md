@@ -28,4 +28,3 @@
 ## When uncertain
 - Read the closest existing implementation and related tests before making a change.
 - Keep the scope to the relevant module and avoid unrelated cleanup.
-- If a change could affect protocol or transport compatibility, confirm the surrounding route and contract code before editing.
